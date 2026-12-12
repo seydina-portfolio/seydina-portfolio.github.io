@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://seydina-portfolio.github.io/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#faf8f3">
+<meta name="theme-color" content="#0a0a0d">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://seydina-portfolio.github.io/">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js');try{const t=localStorage.getItem('smn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>document.documentElement.classList.add('js');{let t=null;try{t=localStorage.getItem('smn-theme')}catch(e){}document.documentElement.dataset.theme=t||'dark'}</script>
 <style>
 :root{color-scheme:light;--pink:#d6336c;--bg:#ffffff;--cream:#fbf4ea;--ink:#0d0d12;--mute:#5c5e68;--line:rgba(0,0,0,.08);--glass:rgba(255,255,255,.62);--card:#ffffff;--soft:#f4f3f7;--tile:#6a6870;--acc:#7048e8;--grad:linear-gradient(90deg,#3b5bdb,#7048e8 45%,#c2255c);--hl:rgba(255,255,255,.6);--w1:#f3f0ff;--w2:#fff0f6;--w3:#e7f5ff;--tgbd:rgba(112,72,232,.45);--tgc:#5f3dc4;--tgbg:rgba(243,240,255,.7);--idbg:#ffffff;--picbg:rgba(0,0,0,.04);--picbd:rgba(0,0,0,.1);--picsh:rgba(0,0,0,.12);--glow:rgba(200,170,240,.25);--glow2:rgba(200,170,240,.35);--carbg:#eceef3;--dot:rgba(0,0,0,.22)}
 :root[data-theme=dark]{color-scheme:dark;--bg:#0a0a0d;--cream:#15121a;--ink:#f1f1f4;--mute:#a3a5ae;--line:rgba(255,255,255,.09);--glass:rgba(22,22,28,.62);--card:#121217;--soft:#1a1a21;--tile:#2c2c35;--acc:#9775fa;--grad:linear-gradient(90deg,#748ffc,#9775fa 45%,#f06595);--hl:rgba(255,255,255,.08);--w1:#18142a;--w2:#24121b;--w3:#0f1a26;--tgbd:rgba(160,140,255,.4);--tgc:#b9a8ff;--tgbg:rgba(30,24,50,.6);--idbg:#0d0d12;--picbg:rgba(255,255,255,.05);--picbd:rgba(255,255,255,.14);--picsh:rgba(13,13,18,.35);--glow:rgba(112,72,232,.18);--glow2:rgba(112,72,232,.22);--carbg:#16161c;--dot:rgba(255,255,255,.28)}
@@ -335,14 +335,14 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 .car .zoom img{display:block;width:100%;height:100%;object-fit:contain;border-radius:10px;filter:drop-shadow(0 8px 18px rgba(20,10,60,.16));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .car .zoom:hover img{transform:scale(1.015)}
 .cnav{position:absolute;top:calc(50% - 18px);transform:translateY(-50%);z-index:2;width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);color:var(--ink);cursor:pointer;opacity:0;transition:opacity .25s,transform .25s;box-shadow:0 6px 18px rgba(0,0,0,.12)}
-.cnav svg{width:18px;height:18px}.cnav.prev{left:10px}.cnav.next{right:10px}
+.cnav svg{position:static;width:18px;height:18px}.cnav.prev{left:10px}.cnav.next{right:10px}
 .car .vc{position:static;padding:12px 0 0 16px;color:var(--mute);white-space:normal;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .cbar{display:flex;align-items:center;gap:2px;padding:6px 10px 0 0}
 @media(min-width:861px){.rowp:nth-child(odd):has(.car){grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr)}.rowp:nth-child(even):has(.car){grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr)}}
 @media(max-width:480px){.car{grid-template-columns:minmax(0,1fr)}.car .vc{padding:10px 14px 0}.cbar{justify-self:center;padding:4px 0 0}}
 .cb{flex:none;width:34px;height:34px;display:grid;place-items:center;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .2s,color .2s}
 .cb:hover{border-color:var(--acc);color:var(--acc)}
-.cb svg{width:16px;height:16px}
+.cb svg{position:static;width:16px;height:16px}
 .dots{display:flex}
 .dots button{width:24px;height:24px;display:grid;place-items:center;padding:0;border:0;background:none;cursor:pointer}
 .dots button::after{content:"";width:7px;height:7px;border-radius:9px;background:var(--dot);transition:width .35s,background .35s}
@@ -468,7 +468,6 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 <div class="ov top" id="kov" role="dialog" aria-modal="true" aria-label="Palette de commandes"><div class="pal"><input id="kin" placeholder="Rechercher une section, un projet, une action…" autocomplete="off" aria-label="Recherche"><ul class="res" id="kres" role="listbox"></ul><div class="ph"><span>↑ ↓ naviguer · Entrée ouvrir</span><span>Échap fermer</span></div></div></div>
 <div id="toast" role="status"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -695,7 +694,7 @@ const t0=performance.now();
 (function ls(now){ticks.forEach(o=>(still||o.on)&&o.fn(still?3:(now-t0)/1000));if(!still)requestAnimationFrame(ls)})(performance.now());
 
 /* ---------- 3D ---------- */
-if(window.THREE){
+const start3D=THREE=>{
  const dotTex=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d'),g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'#fff');g.addColorStop(.5,'rgba(255,255,255,.95)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c)})();
  const mk=(cv,fov)=>{const r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));const o={r,sc:new THREE.Scene(),cam:new THREE.PerspectiveCamera(fov,1,.1,200),vis:true,dy:0,dx:0,mx:0,my:0};
   const fit=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);o.cam.aspect=w/h;o.fit&&o.fit();o.cam.updateProjectionMatrix()};o.resize=fit;
@@ -768,7 +767,9 @@ if(window.THREE){
    M.r.render(M.sc,M.cam)}
   if(!still&&!force)requestAnimationFrame(frame)}
  if(still){setM(2);mt=.999;const f=()=>frame(performance.now(),true);f();new ResizeObserver(f).observe(document.body);new MutationObserver(f).observe(document.documentElement,{attributes:true})}else requestAnimationFrame(frame);
-}else{$('#gc').style.display='none';$('#mc').style.display='none';$('#mstage').style.display='none'}
+};
+const no3D=()=>{$('#gc').style.display='none';$('#mc').style.display='none';$('#mstage').style.display='none'};
+import('https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.min.js').then(start3D,no3D);
 }
 </script>
 </body>
